@@ -1,0 +1,23 @@
+# Visual Studio çıktı ve çalışma klasörleri
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Yerel bağlantı dizeleri, parolalar ve API anahtarı dosyaları
+appsettings.Local.json
+appsettings.*.json
+!appsettings.Example.json
+secrets.config
+*.secrets
+.env
+.env.*
+
+# Derleme, test ve paket artıkları
+*.log
+TestResults/
+[Dd]ebug/
+[Rr]elease/
