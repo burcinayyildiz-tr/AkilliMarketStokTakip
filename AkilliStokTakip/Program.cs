@@ -1,17 +1,22 @@
-namespace AkilliStokTakip
+using AkilliStokTakip.Forms;
+using DevExpress.LookAndFeel;
+using DevExpress.XtraEditors;
+
+namespace AkilliStokTakip;
+
+internal static class Program
 {
-    internal static class Program
+    [STAThread]
+    static void Main()
     {
-        /// <summary>
-        ///  The main entry point for the application.
-        /// </summary>
-        [STAThread]
-        static void Main()
-        {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
-            ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
-        }
+        ApplicationConfiguration.Initialize();
+
+        WindowsFormsSettings.ForceDirectXPaint();
+        WindowsFormsSettings.EnableFormSkins();
+        WindowsFormsSettings.DefaultFont = new Font("Segoe UI", 9.5f);
+
+        UserLookAndFeel.Default.SetSkinStyle("WXI");
+
+        Application.Run(new AnaForm());
     }
 }
