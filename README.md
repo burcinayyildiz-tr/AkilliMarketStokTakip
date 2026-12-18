@@ -1,4 +1,4 @@
-# Akıllı Stok Takip (`AkilliMarketStokTakip`)
+# Akıllı Stok Takip (`AkilliStokTakip`)
 
 Elazığ ilçe şubeleri için geliştirilmiş, **C# Windows Forms (DevExpress)**, **Entity Framework Core** ve **SQL Server** tabanlı perakende zinciri stok yönetim uygulaması.
 
